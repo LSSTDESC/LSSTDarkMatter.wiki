@@ -10,7 +10,7 @@
     <tr>
       <td>Dwarf Galaxies (and Low Surface Brightness Galaxies)</td>
       <td>
-        <span>Luminosity function (missing satellites), kinematics and density (too big to fail)</span>
+        <span>Luminosity function (missing satellites), kinematics and density (too big to fail), wide binary fraction, constraining anisotropy parameter with proper motions</span>
       </td>
       <td>
         <a href="https://academic.oup.com/mnras/article-lookup/doi/10.1093/mnras/stw2185">Williams, et al. 2016</a>
